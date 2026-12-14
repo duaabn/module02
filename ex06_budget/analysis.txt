@@ -1,0 +1,62 @@
+EXERCISE 06: BUDGET - ANALYSIS OF THE LAST 3 MONTHS
+Source: statements.csv (joint account). All amounts in EUR. Income (salaries) excluded from spending.
+
+1. SPENDING BY CATEGORY
+| Category                | 3 months ago | 2 months ago | Last month |     Total |
+|-------------------------|--------------|--------------|------------|-----------|
+| Housing                 |     2,205.40 |     2,212.10 |   2,198.60 |  6,616.10 |
+| Food                    |       570.95 |       847.60 |     578.60 |  1,997.15 |
+| Leisure                 |       232.00 |       342.90 |      72.00 |    646.90 |
+| Transport               |       164.40 |       208.80 |     164.40 |    537.60 |
+| Subscriptions & telecom |       165.97 |       165.97 |     198.96 |    530.90 |
+| Insurance               |       134.00 |       134.00 |     134.00 |    402.00 |
+| School                  |         0.00 |         0.00 |     197.60 |    197.60 |
+| Moving (one-off)        |         0.00 |         0.00 |      54.90 |     54.90 |
+| Health                  |        23.80 |         0.00 |      15.40 |     39.20 |
+| Total                   |     3,496.52 |     3,911.37 |   3,614.46 | 11,022.35 |
+Notes: Housing = rent + electricity + residence parking. Food = supermarket + market.
+Transport = transport passes + fuel. Subscriptions & telecom = streaming, music, Galactic Prime,
+broadband, mobile plan, fitness club. School = canteen + school supplies. Raw statement totals are
+shown (the duplicated supermarket charge of anomaly 1 is NOT removed). Monthly income: EUR 6,000.00
+(3,400.00 + 2,600.00), so the household ran a surplus of about 2,100-2,500 per month.
+
+2. ANOMALIES
+| Date                 | Label                                                      | Amount (EUR)  | Problem                                                                                  |
+|----------------------|------------------------------------------------------------|---------------|------------------------------------------------------------------------------------------|
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET                                  | 132.40        | Charged twice the same day for the same amount: probable duplicate, ask for a refund     |
+| Day 12, every month  | DD STREAMGALAXY                                            | 12.99         | Two identical STREAMGALAXY debits every month (6 in total): probable double subscription |
+| Last month, day 12   | DD STREAMGALAXY                                            | 15.99         | One of the two subscriptions rose from 12.99 to 15.99 (+3.00) with no notice             |
+| Last month, day 14   | DD GALACTIC PRIME MONTHLY SUBSCRIPTION                     | 29.99         | New recurring subscription, absent in the first two months: check it is wanted           |
+| 2 months ago, day 27 | CARD FUEL ORBITAL STATION 7                                | 112.80        | Fuel up 65% vs 68.40 in the other months: unusually high fill-up                         |
+| Day 7-8, every month | DD VOGON INSURANCE HOME + DD TOWEL INSURANCE HOME CONTENTS | 42.00 + 38.00 | Two separate home policies: possible overlap in cover (to be checked, not proven)        |
+
+3. SAVINGS
+| Saving                                         | Calculation                                  | Gain over a year (EUR) |
+|------------------------------------------------|----------------------------------------------|------------------------|
+| Cancel the duplicate StreamGalaxy subscription | 12.99 x 12 months (keeping one subscription) |                 155.88 |
+| Cancel Galactic Prime (new, unexplained)       | 29.99 x 12 months                            |                 359.88 |
+| Cancel Zaphod Fitness Club Light City          | 45.00 x 12 months                            |                 540.00 |
+| Total                                          |                                              |               1,055.76 |
+Not counted: the 132.40 refund for the double supermarket charge (one-off).
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item                    | Monthly amount (EUR) | Comment                                                                       |
+|-------------------------|----------------------|-------------------------------------------------------------------------------|
+| Rent                    |             1,650.00 | Given: new rent incl. charges                                                 |
+| Electricity             |                95.37 | Average of the 3 months (95.40 / 102.10 / 88.60); may differ                  |
+| Insurance               |               134.00 | Home 42 + contents 38 + car 54; same as now, update the address               |
+| Food                    |               621.58 | Monthly average supermarket + market, duplicate charge excluded               |
+| Fuel / transport        |                83.20 | Average fuel only; Light City passes (96.00) dropped, local transport unknown |
+| Broadband + mobile plan |                85.00 | 35 + 50, assumed unchanged                                                    |
+| Streaming + music       |                22.98 | StreamGalaxy 12.99 (one only) + Babel Music 9.99                              |
+| School canteen          |               110.00 | Last month's amount; depends on new school                                    |
+| Health / pharmacy       |                13.07 | Monthly average                                                               |
+| Leisure                 |               215.63 | Monthly average of the 3 months (incl. holiday club, restaurants)             |
+| Total                   |             3,030.83 | vs 3,614.46 last month and a 3-month average of 3,674.12                      |
+
+Excluded because linked to Light City or no longer relevant: residence parking (60.00), Light City
+transport passes (96.00), Zaphod Fitness Club (45.00), Galactic Prime (29.99), second StreamGalaxy
+(12.99). One-offs excluded: moving boxes, school supplies.
+Income check: with both salaries (6,000.00) the forecast leaves about 2,969.17 per month; with the
+Lumio salary alone (3,400.00) it would leave about 369.17, so the second job in Magrathea
+is worth confirming. The moving costs themselves are not included in this monthly budget.
