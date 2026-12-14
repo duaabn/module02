@@ -1,0 +1,43 @@
+CLEANING DONE
+- Duplicates removed: 7 (ids 1039, 1062, 1063, 1064, 1065, 1066, 1067). Each was the same client entered twice
+  (same name, planet, last order, revenue and contact), only written differently. Kept: 1068 (Workshop Vega, the
+  copy with a contact), 1040, 1028, 1056, 1045, 1016, 1008. Final file: 61 clients (68 before).
+- NOT a duplicate: House Stellar 1001 (Betelgeuse V) and 1061 (Han Wavel). Same name but different planet, order
+  date, amount and contact email, so they are two clients. Both kept.
+- Dates: 4 formats (12.10.17, 19/05/7418, "April 27, 7418", 7418-03-08) converted to YYYY-MM-DD. Slash dates were
+  read day first (e.g. 27/06/7418 exists, so month first is impossible); 2-digit years 17/18 read as 7417/7418.
+- Amounts: removed "EUR", "€" and thousand spaces; decimal comma turned into a point (52 794,26 € -> 52794.26).
+  Blank amounts (12 rows) set to 0.00: every one of them has a last order before 7418, so no revenue last year.
+- Statuses: yes/actif/ACTIVE/Active -> active; no/inactif/INACTIVE/Inactive -> inactive.
+- Planets: many spelling variants merged into 6 names (Betelgeuse V, Ursa Minor Beta, Magrathea, Santraginus V,
+  Vogsphere, Han Wavel), e.g. "Bételgeuse V", "betelgeuse 5", "UMB", "Ursa Minor β", "magrathéa", "Han-Wavel".
+- Client names: leading/trailing spaces trimmed; "LIGHTS ORION" and "BOUTIQUE STELLAR" put back in normal case.
+- Left as is, to check: 9 clients have no contact (left empty, not invented); id 1061 House Stellar has
+  "EUR 7420" as revenue (kept as 7420.00, but it looks suspiciously like the year, worth verifying).
+
+ACTIVE CLIENTS TO FOLLOW UP
+(active, last order before 7418-01-01, so no order at all last year)
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Protect the top 8 clients first. They make 51.7% of last year's revenue (EUR 548k of EUR 1.06M), and 20 clients
+   make 81%. Three of the top 8 (Decor Arcturus, the biggest at EUR 84k; Boutique Comet EUR 53k; Decor Orion
+   EUR 47k) have no contact on file: get a named contact and an account owner for each before the move.
+2. Win back inactive clients that still bought last year. 10 inactive clients brought EUR 146.9k (13.9% of revenue).
+   Start with Decor Orion (EUR 46.6k) and Bazaar Pulsar (EUR 26.8k), then Bazaar Andromeda (EUR 22.2k): the first
+   two have no contact in the file, so find one. Marking them inactive may be premature.
+3. Put the commercial effort where each client is worth most. Vogsphere and Santraginus V give 46% of revenue
+   with only 15 of 61 clients (about EUR 31-35k per client), while Han Wavel has 10 clients for 7.8% of revenue
+   (EUR 8.3k per client). Prioritise visits and offers on the first two, and call the 10 clients of the follow-up
+   list above (20% of the 49 active clients earned EUR 0 last year) before they drift into inactive.
